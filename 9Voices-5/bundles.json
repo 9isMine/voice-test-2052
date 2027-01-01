@@ -1,0 +1,44 @@
+{
+  "manifest": [
+    {
+      "key": "voices/ghost2/Audio/ghost2_audio.bundle",
+      "dependencyKeys": []
+    },
+    {
+      "key": "voices/ghost2/Voices/ghost2_voice.bundle",
+      "dependencyKeys": [
+        "voices/ghost2/Audio/ghost2_audio.bundle"
+      ]
+    },
+    {
+      "key": "voices/Ghost/Audio/ghost_audio.bundle",
+      "dependencyKeys": []
+    },
+    {
+      "key": "voices/Ghost/Voices/ghost_voice.bundle",
+      "dependencyKeys": [
+        "voices/Ghost/Audio/ghost_audio.bundle"
+      ]
+    },
+    {
+      "key": "voices/badcop/Audio/badcop_audio.bundle",
+      "dependencyKeys": []
+    },
+    {
+      "key": "voices/badcop/Voices/badcop_voice.bundle",
+      "dependencyKeys": [
+        "voices/badcop/Audio/badcop_audio.bundle"
+      ]
+    },
+    {
+      "key": "voices/beatcop/Audio/beatcop_audio.bundle",
+      "dependencyKeys": []
+    },
+    {
+      "key": "voices/beatcop/Voices/beatcop_voice.bundle",
+      "dependencyKeys": [
+        "voices/beatcop/Audio/beatcop_audio.bundle"
+      ]
+    }
+  ]
+}
